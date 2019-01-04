@@ -1,0 +1,1 @@
+This simple webpage uses pure css animation. Shapes and text were created using Adobe
